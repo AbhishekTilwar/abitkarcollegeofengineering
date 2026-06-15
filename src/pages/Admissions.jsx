@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { ChevronDown, ArrowUpRight, Download } from 'lucide-react';
 import SEO from '../components/SEO';
 import { COLLEGE, ADMISSION_RESOURCES, ADMISSION_FAQ, REQUIRED_DOCUMENTS_FE, IMAGES } from '../data/college';
@@ -33,14 +33,6 @@ function FAQ({ q, a }) {
 }
 
 export default function Admissions() {
-  useEffect(() => {
-    if (window.location.hash === '#enquiry') {
-      setTimeout(() => {
-        document.getElementById('enquiry')?.scrollIntoView({ behavior: 'smooth' });
-      }, 100);
-    }
-  }, []);
-
   return (
     <>
       <SEO title="Admissions" path="/admissions" />

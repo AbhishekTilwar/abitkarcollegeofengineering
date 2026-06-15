@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import clsx from 'clsx';
 import { COLLEGE, BTECH_PROGRAMS } from '../../data/college';
+import { scrollToElement } from '../../hooks/useLenis';
 import Button from '../ui/Button';
 import CollegeLogo from '../ui/CollegeLogo';
 
@@ -42,7 +43,7 @@ export default function Navbar() {
 
   const scrollTo = (hash) => {
     if (isHome) {
-      document.getElementById(hash)?.scrollIntoView({ behavior: 'smooth' });
+      scrollToElement(hash);
     }
   };
 

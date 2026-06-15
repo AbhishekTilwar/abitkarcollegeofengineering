@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { ArrowUp } from 'lucide-react';
+import { scrollToTop } from '../../hooks/useLenis';
 
 export default function BackToTop() {
   const [visible, setVisible] = useState(false);
@@ -14,7 +15,7 @@ export default function BackToTop() {
 
   return (
     <button
-      onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+      onClick={() => scrollToTop(false)}
       className="hidden sm:flex fixed bottom-24 md:bottom-6 right-6 z-40 w-11 h-11 items-center justify-center rounded-full bg-white border border-black/[0.08] text-navy shadow-[var(--shadow-card)] hover:shadow-[var(--shadow-card-hover)] transition-shadow"
       aria-label="Back to top"
     >
