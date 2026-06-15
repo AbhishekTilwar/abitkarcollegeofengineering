@@ -1,8 +1,11 @@
-import { Suspense, lazy } from 'react';
+import { Suspense, lazy, useState } from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
 import { useLenis } from './hooks/useLenis';
 import Layout from './components/layout/Layout';
+import SplashScreen from './components/layout/SplashScreen';
+
+const SPLASH_KEY = 'aacoep-splash-done';
 
 const Home = lazy(() => import('./pages/Home'));
 const AboutPage = lazy(() => import('./pages/AboutPage'));
@@ -51,9 +54,21 @@ function AppContent() {
 }
 
 export default function App() {
+  const [showSplash, setShowSplash] = useState(
+    () => sessionStorage.getItem(SPLASH_KEY) !== '1',
+  );
+
+  const handleSplashComplete = () => {
+    sessionStorage.setItem(SPLASH_KEY, '1');
+    setShowSplash(false);
+  };
+
   return (
     <HelmetProvider>
-      <AppContent />
+      <div className={showSplash ? 'invisible' : undefined} aria-hidden={showSplash}>
+        <AppContent />
+      </div>
+      {showSplash && <SplashScreen onComplete={handleSplashComplete} />}
     </HelmetProvider>
   );
 }
