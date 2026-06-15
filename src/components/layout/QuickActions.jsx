@@ -1,8 +1,9 @@
 import { Link } from 'react-router-dom';
 import { MessageSquare, Phone } from 'lucide-react';
+import clsx from 'clsx';
 import { COLLEGE } from '../../data/college';
 
-export default function QuickActions() {
+export default function QuickActions({ hideMobileChrome = false }) {
   return (
     <>
       {/* Desktop — compact action strip */}
@@ -24,7 +25,12 @@ export default function QuickActions() {
       </div>
 
       {/* Mobile — sticky bottom bar */}
-      <div className="md:hidden fixed bottom-0 inset-x-0 z-50 mobile-sticky-bar safe-bottom">
+      <div
+        className={clsx(
+          'md:hidden fixed bottom-0 inset-x-0 z-50 mobile-sticky-bar safe-bottom transition-transform duration-300 ease-out',
+          hideMobileChrome ? 'translate-y-full pointer-events-none' : 'translate-y-0',
+        )}
+      >
         <div className="grid grid-cols-2 gap-2.5 p-3 max-w-lg mx-auto">
           <Link
             to="/admissions#enquiry"

@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react';
 import AdmissionBanner from './AdmissionBanner';
 import Navbar from './Navbar';
 
-export default function SiteHeader() {
+export default function SiteHeader({ hideMobileChrome = false }) {
   const ref = useRef(null);
 
   useEffect(() => {
@@ -26,7 +26,7 @@ export default function SiteHeader() {
 
   return (
     <div ref={ref} className="fixed top-0 inset-x-0 z-50 safe-top">
-      <AdmissionBanner />
+      <AdmissionBanner hidden={hideMobileChrome} />
       <Navbar />
     </div>
   );
