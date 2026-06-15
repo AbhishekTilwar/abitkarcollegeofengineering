@@ -54,7 +54,7 @@ export default function Navbar() {
 
   return (
     <>
-      <header className={clsx('fixed top-[34px] sm:top-[36px] left-0 right-0 z-50 transition-all duration-300', navBg)}>
+      <header className={clsx('w-full transition-all duration-300', navBg)}>
         <div className="container-wide">
           <div className="flex items-center justify-between h-16 sm:h-[4.5rem]">
             <Link to="/" className="flex items-center gap-2.5 sm:gap-3 shrink-0">
@@ -157,7 +157,7 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {mobileOpen && (
-        <div className="fixed inset-0 z-[55] lg:hidden top-[98px] sm:top-[100px]">
+        <div className="fixed inset-x-0 bottom-0 z-[55] lg:hidden top-[var(--site-header-height,5.5rem)]">
           <div className="absolute inset-0 bg-navy/40" onClick={() => setMobileOpen(false)} />
           <div className="absolute inset-y-0 right-0 w-full max-w-sm bg-white shadow-2xl flex flex-col safe-bottom">
             <div className="flex items-center justify-between px-5 h-14 border-b border-black/[0.08]">

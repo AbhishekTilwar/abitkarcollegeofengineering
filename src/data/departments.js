@@ -41,7 +41,7 @@ export const DEPARTMENTS = {
   'mechanical-engineering': {
     title: 'Mechanical Engineering',
     slug: 'mechanical-engineering',
-    hero: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1600&h=900&fit=crop',
+    hero: 'https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=1600&h=900&fit=crop',
     overview: 'The Mechanical Engineering department combines traditional engineering principles with modern CAD/CAM, robotics, and automation technologies to prepare versatile engineers.',
     vision: 'To develop innovative mechanical engineers who contribute to sustainable industrial growth.',
     mission: 'Provide experiential learning through state-of-the-art labs, workshops, and industry internships.',
@@ -79,7 +79,7 @@ export const DEPARTMENTS = {
   'electrical-engineering': {
     title: 'Electrical Engineering',
     slug: 'electrical-engineering',
-    hero: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1600&h=900&fit=crop',
+    hero: 'https://images.unsplash.com/photo-1592659762303-90081d34b277?w=1600&h=900&fit=crop',
     overview: 'The Electrical Engineering program covers power systems, control engineering, and renewable energy — preparing engineers for the evolving energy landscape.',
     vision: 'To produce electrical engineers who power innovation in energy and automation.',
     mission: 'Deliver comprehensive education in electrical sciences with emphasis on renewable energy and smart grids.',

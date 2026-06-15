@@ -1,11 +1,10 @@
 import { Outlet, useLocation } from 'react-router-dom';
-import Navbar from './Navbar';
+import SiteHeader from './SiteHeader';
 import Footer from './Footer';
 import ScrollProgress from './ScrollProgress';
 import ScrollToTop from './ScrollToTop';
 import BackToTop from './BackToTop';
 import QuickActions from './QuickActions';
-import AdmissionBanner from './AdmissionBanner';
 
 export default function Layout() {
   const location = useLocation();
@@ -14,8 +13,7 @@ export default function Layout() {
     <>
       <ScrollToTop />
       <ScrollProgress />
-      <AdmissionBanner />
-      <Navbar />
+      <SiteHeader />
       <main className="min-h-screen pb-mobile-nav md:pb-0">
         <Outlet key={location.pathname} />
       </main>

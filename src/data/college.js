@@ -148,7 +148,7 @@ export const BTECH_PROGRAMS = [
     title: 'Mechanical Engineering',
     slug: 'mechanical-engineering',
     icon: 'Cog',
-    image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&h=600&fit=crop',
+    image: 'https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800&h=600&fit=crop',
     careers: ['Design Engineer', 'Production Manager', 'Automotive Engineer', 'R&D Specialist'],
     labs: ['CAD/CAM Lab', 'Thermal Lab', 'Manufacturing Lab'],
     industry: 'Core manufacturing, automotive, and aerospace industries',
@@ -170,7 +170,7 @@ export const BTECH_PROGRAMS = [
     title: 'Electrical Engineering',
     slug: 'electrical-engineering',
     icon: 'Zap',
-    image: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&h=600&fit=crop',
+    image: 'https://images.unsplash.com/photo-1592659762303-90081d34b277?w=800&h=600&fit=crop',
     careers: ['Power Systems Engineer', 'Control Engineer', 'Renewable Energy Specialist'],
     labs: ['Power Systems Lab', 'Control Systems Lab', 'Electrical Machines Lab'],
     industry: 'Power generation, renewables, and industrial automation',
@@ -301,9 +301,9 @@ export const CAMPUS_LIFE = [
 
 export const TESTIMONIALS = [
   { name: 'Rahul Patil', role: 'B.Tech Student', type: 'student', quote: 'AA COEP transformed my career path. The hands-on learning and industry exposure prepared me for the real world.', image: 'https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?w=200&h=200&fit=crop&crop=face' },
-  { name: 'Mrs. Sunita Desai', role: 'Parent', type: 'parent', quote: 'We chose AA COEP for its commitment to rural empowerment. Our son receives world-class education on a beautiful campus.', image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop' },
-  { name: 'Amit Kulkarni', role: 'Alumni, TCS', type: 'alumni', quote: 'The foundation I built at AA COEP gave me the confidence to excel at TCS. Grateful for the mentorship.', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&h=200&fit=crop' },
-  { name: 'Priya Sharma', role: 'HR Manager, Infosys', type: 'recruiter', quote: 'AA COEP graduates demonstrate strong technical skills and a remarkable work ethic. A preferred recruitment partner.', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&h=200&fit=crop' },
+  { name: 'Mrs. Sunita Desai', role: 'Parent', type: 'parent', quote: 'We chose AA COEP for its commitment to rural empowerment. Our son receives world-class education on a beautiful campus.', image: 'https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=200&h=200&fit=crop&crop=face' },
+  { name: 'Amit Kulkarni', role: 'Alumni, TCS', type: 'alumni', quote: 'The foundation I built at AA COEP gave me the confidence to excel at TCS. Grateful for the mentorship.', image: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200&h=200&fit=crop&crop=face' },
+  { name: 'Priya Sharma', role: 'HR Manager, Infosys', type: 'recruiter', quote: 'AA COEP graduates demonstrate strong technical skills and a remarkable work ethic. A preferred recruitment partner.', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&h=200&fit=crop&crop=face' },
 ];
 
 export const ACHIEVEMENTS = [
