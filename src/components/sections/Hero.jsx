@@ -19,15 +19,15 @@ export default function Hero() {
         <div className="absolute inset-0 bg-gradient-to-t from-navy via-navy/80 to-navy/50" />
       </div>
 
-      <div className="relative z-10 container-wide w-full pb-16 sm:pb-20 lg:pb-28 pt-36 sm:pt-40 lg:pt-44">
+      <div className="relative z-10 container-wide w-full pb-20 sm:pb-20 lg:pb-28 pt-32 sm:pt-40 lg:pt-44">
         <FadeUp>
-          <p className="section-label text-gold mb-4 sm:mb-5">
+          <p className="section-label text-gold mb-3 sm:mb-5">
             {COLLEGE.approvals[0]} · Est. {COLLEGE.established}
           </p>
         </FadeUp>
 
         <FadeUp delay={80}>
-          <h1 className="font-display text-[2.25rem] sm:text-5xl md:text-6xl lg:text-[4.25rem] font-medium text-white leading-[1.1] tracking-tight max-w-4xl text-balance">
+          <h1 className="font-display text-[2rem] sm:text-5xl md:text-6xl lg:text-[4.25rem] font-medium text-white leading-[1.08] tracking-tight max-w-4xl text-balance">
             Building Engineers.
             <br />
             <span className="text-gold">Shaping the Future.</span>
@@ -35,17 +35,17 @@ export default function Hero() {
         </FadeUp>
 
         <FadeUp delay={160}>
-          <p className="mt-5 sm:mt-6 text-base sm:text-lg text-white/75 max-w-xl leading-relaxed">
+          <p className="mt-4 sm:mt-6 text-[0.9375rem] sm:text-lg text-white/80 max-w-xl leading-relaxed">
             Empowering rural talent through world-class engineering education on a {COLLEGE.campus.toLowerCase()} in the {COLLEGE.region}.
           </p>
         </FadeUp>
 
         <FadeUp delay={240}>
-          <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row gap-3 sm:gap-4">
-            <Button to="/admissions" variant="gold" size="lg" className="w-full sm:w-auto">
+          <div className="mt-7 sm:mt-10 flex flex-col gap-3 sm:flex-row sm:gap-4">
+            <Button to="/admissions" variant="gold" size="lg" className="w-full sm:w-auto !rounded-xl">
               Admission Enquiry
             </Button>
-            <Button to="/contact" variant="outline-light" size="lg" className="w-full sm:w-auto">
+            <Button to="/contact" variant="outline-light" size="lg" className="w-full sm:w-auto !rounded-xl">
               Connect
             </Button>
           </div>

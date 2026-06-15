@@ -5,7 +5,7 @@ export default function Card({ children, className, hover = true, padding = true
     <div
       className={clsx(
         'card rounded-xl border border-black/[0.08] bg-card',
-        padding && 'p-6 sm:p-8',
+        padding && 'p-5 sm:p-8',
         hover && 'card-hover',
         className
       )}

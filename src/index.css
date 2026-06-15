@@ -65,7 +65,7 @@
   }
 
   .section {
-    @apply py-16 sm:py-20 lg:py-28;
+    @apply py-12 sm:py-20 lg:py-28;
   }
 
   .section-alt {
@@ -81,19 +81,19 @@
   }
 
   .section-title {
-    @apply font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-medium text-navy leading-[1.15] tracking-tight;
+    @apply font-display text-[1.75rem] sm:text-4xl lg:text-[2.75rem] font-medium text-navy leading-[1.15] tracking-tight;
   }
 
   .section-title-light {
-    @apply font-display text-3xl sm:text-4xl lg:text-[2.75rem] font-medium text-white leading-[1.15] tracking-tight;
+    @apply font-display text-[1.75rem] sm:text-4xl lg:text-[2.75rem] font-medium text-white leading-[1.15] tracking-tight;
   }
 
   .section-desc {
-    @apply text-muted text-base sm:text-lg leading-relaxed max-w-2xl;
+    @apply text-muted text-[0.9375rem] sm:text-lg leading-relaxed max-w-2xl;
   }
 
   .card {
-    @apply bg-card rounded-xl border border-black/[0.08] p-6 sm:p-8;
+    @apply bg-card rounded-2xl sm:rounded-xl border border-black/[0.08] p-5 sm:p-8;
     box-shadow: var(--shadow-card);
   }
 
@@ -195,6 +195,47 @@
   .skeleton {
     @apply animate-pulse bg-black/[0.06] rounded-lg;
   }
+
+  .mobile-chip-scroll {
+    display: flex;
+    gap: 0.5rem;
+    overflow-x: auto;
+    padding-bottom: 0.25rem;
+    margin-left: -1rem;
+    margin-right: -1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .mobile-chip-scroll::-webkit-scrollbar {
+    display: none;
+  }
+
+  @media (min-width: 640px) {
+    .mobile-chip-scroll {
+      margin-left: 0;
+      margin-right: 0;
+      padding-left: 0;
+      padding-right: 0;
+      flex-wrap: wrap;
+      justify-content: center;
+      overflow: visible;
+    }
+  }
+
+  .mobile-chip-scroll > * {
+    scroll-snap-align: start;
+    flex-shrink: 0;
+  }
+
+  .mobile-sticky-bar {
+    @apply bg-white/98 backdrop-blur-xl border-t border-black/[0.06];
+    box-shadow: 0 -8px 32px rgba(11, 31, 58, 0.1);
+  }
 }
 
 @layer utilities {
@@ -212,5 +253,13 @@
 
   .safe-bottom {
     padding-bottom: env(safe-area-inset-bottom, 0);
+  }
+
+  .safe-top {
+    padding-top: env(safe-area-inset-top, 0);
+  }
+
+  .pb-mobile-nav {
+    padding-bottom: calc(5.75rem + env(safe-area-inset-bottom, 0px));
   }
 }

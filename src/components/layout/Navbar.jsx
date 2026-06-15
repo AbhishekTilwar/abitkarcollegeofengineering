@@ -158,22 +158,22 @@ export default function Navbar() {
       {mobileOpen && (
         <div className="fixed inset-0 z-[55] lg:hidden top-[98px] sm:top-[100px]">
           <div className="absolute inset-0 bg-navy/40" onClick={() => setMobileOpen(false)} />
-          <div className="absolute inset-y-0 right-0 w-full max-w-sm bg-white shadow-2xl flex flex-col">
-            <div className="flex items-center justify-between px-5 h-16 border-b border-black/[0.08]">
+          <div className="absolute inset-y-0 right-0 w-full max-w-sm bg-white shadow-2xl flex flex-col safe-bottom">
+            <div className="flex items-center justify-between px-5 h-14 border-b border-black/[0.08]">
               <span className="font-display font-semibold text-navy">{COLLEGE.shortName}</span>
               <button onClick={() => setMobileOpen(false)} className="p-2 text-ink" aria-label="Close menu">
                 <X className="w-6 h-6" />
               </button>
             </div>
 
-            <nav className="flex-1 overflow-y-auto px-5 py-6">
+            <nav className="flex-1 overflow-y-auto px-5 py-4">
               {NAV_ITEMS.map((item) => (
                 <div key={item.label} className="border-b border-black/[0.06] last:border-0">
                   {item.hasMega ? (
                     <>
                       <button
                         onClick={() => setProgramsOpen(!programsOpen)}
-                        className="flex items-center justify-between w-full py-4 text-lg font-medium text-ink"
+                        className="flex items-center justify-between w-full py-3.5 text-base font-medium text-ink min-h-[48px]"
                       >
                         {item.label}
                         <ChevronDown className={clsx('w-5 h-5 text-muted transition-transform', programsOpen && 'rotate-180')} />
@@ -196,23 +196,23 @@ export default function Navbar() {
                     <Link
                       to={item.href.startsWith('/#') ? '/' : item.href}
                       onClick={() => item.href.startsWith('/#') && scrollTo(item.href.slice(2))}
-                      className="block py-4 text-lg font-medium text-ink"
+                      className="block py-3.5 text-base font-medium text-ink min-h-[48px] flex items-center"
                     >
                       {item.label}
                     </Link>
                   )}
                 </div>
               ))}
-              <Link to="/admissions" className="block py-4 text-lg font-medium text-navy-light">
+              <Link to="/admissions" className="block py-3.5 text-base font-medium text-navy-light min-h-[48px] flex items-center">
                 Admissions
               </Link>
-              <Link to="/gallery" className="block py-4 text-lg font-medium text-ink">
+              <Link to="/gallery" className="block py-3.5 text-base font-medium text-ink min-h-[48px] flex items-center">
                 Gallery
               </Link>
             </nav>
 
-            <div className="p-5 border-t border-black/[0.08] safe-bottom">
-              <Button to="/admissions" variant="gold" className="w-full">
+            <div className="p-4 border-t border-black/[0.08] safe-bottom">
+              <Button to="/admissions" variant="gold" className="w-full !rounded-xl">
                 Admission Enquiry
               </Button>
             </div>

@@ -14,7 +14,7 @@ export default function Layout() {
       <ScrollProgress />
       <AdmissionBanner />
       <Navbar />
-      <main className="min-h-screen pb-[7.5rem] md:pb-0">
+      <main className="min-h-screen pb-mobile-nav md:pb-0">
         <Outlet key={location.pathname} />
       </main>
       <Footer />

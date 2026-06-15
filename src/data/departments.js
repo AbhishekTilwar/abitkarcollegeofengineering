@@ -79,7 +79,7 @@ export const DEPARTMENTS = {
   'electrical-engineering': {
     title: 'Electrical Engineering',
     slug: 'electrical-engineering',
-    hero: 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1600&h=900&fit=crop',
+    hero: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1600&h=900&fit=crop',
     overview: 'The Electrical Engineering program covers power systems, control engineering, and renewable energy — preparing engineers for the evolving energy landscape.',
     vision: 'To produce electrical engineers who power innovation in energy and automation.',
     mission: 'Deliver comprehensive education in electrical sciences with emphasis on renewable energy and smart grids.',

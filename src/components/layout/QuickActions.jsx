@@ -24,24 +24,24 @@ export default function QuickActions() {
       </div>
 
       {/* Mobile — sticky bottom bar */}
-      <div className="md:hidden fixed bottom-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-t border-black/[0.08] safe-bottom shadow-[0_-4px_24px_rgba(11,31,58,0.08)]">
-        <div className="grid grid-cols-2 gap-2 p-3 max-w-lg mx-auto">
+      <div className="md:hidden fixed bottom-0 inset-x-0 z-50 mobile-sticky-bar safe-bottom">
+        <div className="grid grid-cols-2 gap-2.5 p-3 max-w-lg mx-auto">
           <Link
             to="/admissions#enquiry"
-            className="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 min-h-[52px] px-3 rounded-lg border border-black/[0.1] bg-cream text-navy font-medium text-xs sm:text-sm text-center leading-tight"
+            className="flex items-center justify-center gap-2 min-h-[50px] px-3 rounded-xl border border-black/[0.08] bg-cream text-navy font-medium text-sm text-center leading-tight active:scale-[0.98] transition-transform"
           >
             <MessageSquare className="w-4 h-4 text-gold shrink-0" />
             <span>Admission Enquiry</span>
           </Link>
           <Link
             to="/contact"
-            className="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 min-h-[52px] px-3 rounded-lg bg-navy text-white font-medium text-xs sm:text-sm text-center leading-tight hover:bg-navy-light transition-colors"
+            className="flex items-center justify-center gap-2 min-h-[50px] px-3 rounded-xl bg-navy text-white font-medium text-sm text-center leading-tight hover:bg-navy-light active:scale-[0.98] transition-all"
           >
             <Phone className="w-4 h-4 shrink-0" />
             <span>Connect</span>
           </Link>
         </div>
-        <p className="text-[10px] text-center text-muted pb-2 px-4 leading-snug">
+        <p className="text-[10px] text-center text-muted pb-2.5 px-4 leading-snug">
           {COLLEGE.phone[0]} · {COLLEGE.officeHours}
         </p>
       </div>

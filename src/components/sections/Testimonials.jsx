@@ -21,19 +21,19 @@ export default function Testimonials() {
         </FadeUp>
 
         <FadeUp delay={80}>
-          <Card className="text-center">
-            <blockquote className="font-display text-xl sm:text-2xl text-navy leading-relaxed italic">
+          <Card className="text-center !p-6 sm:!p-8">
+            <blockquote className="font-display text-lg sm:text-2xl text-navy leading-relaxed italic">
               &ldquo;{current.quote}&rdquo;
             </blockquote>
-            <div className="flex items-center justify-center gap-4 mt-8 pt-8 border-t border-black/[0.08]">
+            <div className="flex items-center justify-center gap-4 mt-7 sm:mt-8 pt-7 sm:pt-8 border-t border-black/[0.08]">
               <img
                 src={current.image}
                 alt={current.name}
-                className="w-12 h-12 rounded-full object-cover"
+                className="w-14 h-14 sm:w-12 sm:h-12 rounded-full object-cover ring-2 ring-gold/30"
                 loading="lazy"
               />
               <div className="text-left">
-                <p className="font-medium text-ink text-sm">{current.name}</p>
+                <p className="font-medium text-ink text-sm sm:text-base">{current.name}</p>
                 <p className="text-muted text-sm">{current.role}</p>
               </div>
             </div>

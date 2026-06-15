@@ -15,7 +15,7 @@ const QUICK_LINKS = [
 export default function Footer() {
   return (
     <footer className="bg-navy text-white">
-      <div className="container-wide section !py-14 sm:!py-16 lg:!py-20">
+      <div className="container-wide section !py-12 sm:!py-16 lg:!py-20 pb-mobile-nav md:pb-0">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
           <div className="lg:col-span-4">
             <Link to="/" className="inline-flex items-center gap-3 mb-5">

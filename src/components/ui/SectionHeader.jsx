@@ -14,7 +14,7 @@ export default function SectionHeader({
   }[align];
 
   return (
-    <div className={clsx('mb-10 sm:mb-14 max-w-3xl', alignClass, className)}>
+    <div className={clsx('mb-8 sm:mb-14 max-w-3xl', alignClass, className)}>
       {label && <p className="section-label">{label}</p>}
       <h2 className={light ? 'section-title-light' : 'section-title'}>{title}</h2>
       {description && (

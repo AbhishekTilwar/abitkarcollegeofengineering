@@ -170,7 +170,7 @@ export const BTECH_PROGRAMS = [
     title: 'Electrical Engineering',
     slug: 'electrical-engineering',
     icon: 'Zap',
-    image: 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=800&h=600&fit=crop',
+    image: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&h=600&fit=crop',
     careers: ['Power Systems Engineer', 'Control Engineer', 'Renewable Energy Specialist'],
     labs: ['Power Systems Lab', 'Control Systems Lab', 'Electrical Machines Lab'],
     industry: 'Power generation, renewables, and industrial automation',
@@ -193,7 +193,7 @@ export const DIPLOMA_PROGRAMS = [
     id: 'diploma-electrical',
     title: 'Electrical Engineering',
     icon: 'Plug',
-    image: 'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800&h=600&fit=crop',
+    image: 'https://abitkarcollegeofengineering.com/wp-content/uploads/elementor/thumbs/power-qy3h6opu3werq0mp9tzxwiucxq9bkf520i3oyjky5k.png',
     careers: ['Electrician', 'Maintenance Engineer', 'Panel Designer'],
     labs: ['Electrical Workshop', 'Wiring Lab'],
     industry: 'Industrial maintenance and electrical services',
@@ -290,17 +290,17 @@ export const WHY_CHOOSE = [
 
 export const CAMPUS_LIFE = [
   { category: 'Events', image: 'https://abitkarcollegeofengineering.com/wp-content/uploads/2024/12/IMG-20231231-WA0011.jpg', title: 'Campus Events' },
-  { category: 'Festivals', image: 'https://abitkarcollegeofengineering.com/wp-content/uploads/2024/12/culture.png', title: 'Cultural Fest' },
+  { category: 'Festivals', image: 'https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800&h=600&fit=crop', title: 'Cultural Fest' },
   { category: 'Sports', image: 'https://abitkarcollegeofengineering.com/wp-content/uploads/elementor/thumbs/WhatsApp-Image-2025-05-06-at-20.02.04_e11d16c3-1-r5eykjwor05kglcf6hhsrk4mzjs0ckyx8hxssnju38.jpg', title: 'Inter-College Cricket' },
-  { category: 'Clubs', image: 'https://abitkarcollegeofengineering.com/wp-content/uploads/elementor/thumbs/programming-qy3h6pnoaqg21mlc4cekh0ltj44os48scmr6ftjjzc.png', title: 'Coding Club' },
+  { category: 'Clubs', image: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?w=800&h=600&fit=crop', title: 'Coding Club' },
   { category: 'Innovation', image: 'https://abitkarcollegeofengineering.com/wp-content/uploads/2025/04/fd1915544afbc44a3c7faa7544ffb377.jpg', title: 'Industry Connect' },
-  { category: 'Cultural', image: 'https://abitkarcollegeofengineering.com/wp-content/uploads/2024/12/culture.png', title: 'Annual Day' },
+  { category: 'Cultural', image: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop', title: 'Annual Day' },
   { category: 'Sports', image: 'https://abitkarcollegeofengineering.com/wp-content/uploads/2024/12/IMG-20231231-WA0011.jpg', title: 'Sports Complex' },
   { category: 'Events', image: 'https://abitkarcollegeofengineering.com/wp-content/uploads/2025/04/WhatsApp-Image-2025-04-10-at-11.13.44_58130286.jpg', title: 'Guest Lecture Series' },
 ];
 
 export const TESTIMONIALS = [
-  { name: 'Rahul Patil', role: 'B.Tech Student', type: 'student', quote: 'AA COEP transformed my career path. The hands-on learning and industry exposure prepared me for the real world.', image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop' },
+  { name: 'Rahul Patil', role: 'B.Tech Student', type: 'student', quote: 'AA COEP transformed my career path. The hands-on learning and industry exposure prepared me for the real world.', image: 'https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?w=200&h=200&fit=crop&crop=face' },
   { name: 'Mrs. Sunita Desai', role: 'Parent', type: 'parent', quote: 'We chose AA COEP for its commitment to rural empowerment. Our son receives world-class education on a beautiful campus.', image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&h=200&fit=crop' },
   { name: 'Amit Kulkarni', role: 'Alumni, TCS', type: 'alumni', quote: 'The foundation I built at AA COEP gave me the confidence to excel at TCS. Grateful for the mentorship.', image: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&h=200&fit=crop' },
   { name: 'Priya Sharma', role: 'HR Manager, Infosys', type: 'recruiter', quote: 'AA COEP graduates demonstrate strong technical skills and a remarkable work ethic. A preferred recruitment partner.', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&h=200&fit=crop' },
@@ -320,8 +320,8 @@ export const GALLERY_IMAGES = [
   { src: 'https://abitkarcollegeofengineering.com/wp-content/uploads/2025/04/fd1915544afbc44a3c7faa7544ffb377.jpg', category: 'events', alt: 'Students at AA COEP' },
   { src: 'https://abitkarcollegeofengineering.com/wp-content/uploads/elementor/thumbs/Inspiration-scaled-r40p8f4x3tp6tb7mg18gtfo56zhfwd1eikpdv9jl04.jpg', category: 'campus', alt: 'Campus inspiration' },
   { src: 'https://abitkarcollegeofengineering.com/wp-content/uploads/elementor/thumbs/WhatsApp-Image-2025-05-06-at-20.02.04_e11d16c3-1-r5eykjwor05kglcf6hhsrk4mzjs0ckyx8hxssnju38.jpg', category: 'sports', alt: 'Sports activities' },
-  { src: 'https://abitkarcollegeofengineering.com/wp-content/uploads/2024/12/culture.png', category: 'events', alt: 'Cultural programs' },
-  { src: 'https://abitkarcollegeofengineering.com/wp-content/uploads/elementor/thumbs/programming-qy3h6pnoaqg21mlc4cekh0ltj44os48scmr6ftjjzc.png', category: 'academic', alt: 'Computer engineering' },
+  { src: 'https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800&h=600&fit=crop', category: 'events', alt: 'Cultural fest' },
+  { src: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?w=800&h=600&fit=crop', category: 'academic', alt: 'Coding club session' },
   { src: 'https://abitkarcollegeofengineering.com/wp-content/uploads/elementor/thumbs/civil-engineering-qy3hd5tt6t9vpb83gmrf2w0o9acclcuhkjw3z5zbag.png', category: 'academic', alt: 'Civil engineering' },
 ];
 
